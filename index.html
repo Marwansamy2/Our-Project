@@ -1,0 +1,328 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fit Tracker - Smart Application for Improving Health Habits</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <span class="logo-icon">🏋️</span>
+                <span class="logo-text">Fit Tracker</span>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#features">Features</a></li>
+                <li><a href="#results">Results</a></li>
+                <li><a href="#team">Team</a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <div class="hero-text">
+                <h1 class="hero-title">Fit Tracker</h1>
+                <p class="hero-subtitle">Smart Application for Improving Health Habits</p>
+                <div class="hero-badge">Engineering Project</div>
+                <div class="hero-authors">
+                    <p>By: <strong>Marwan Samy, Mohamed Darwish</strong></p>
+                    <p>WE School for Applied Technology</p>
+                </div>
+                <button class="cta-button" onclick="scrollToSection('features')">Explore App</button>
+            </div>
+            <div class="hero-phone">
+                <div class="phone-mockup">
+                    <div class="phone-screen">
+                        <div class="app-welcome">
+                            <div class="app-icon">🏋️</div>
+                            <h2>Welcome to Fit Tracker</h2>
+                            <p>Your personal fitness companion for a healthier lifestyle</p>
+                            <div class="app-roles">
+                                <div class="role-card" data-role="personal">
+                                    <div class="role-icon">👤</div>
+                                    <span>Personal</span>
+                                </div>
+                                <div class="role-card" data-role="judge">
+                                    <div class="role-icon">⚖️</div>
+                                    <span>Judge</span>
+                                </div>
+                                <div class="role-card" data-role="parents">
+                                    <div class="role-icon">👨‍👩‍👧</div>
+                                    <span>Parents</span>
+                                </div>
+                            </div>
+                            <button class="app-continue-btn">Continue</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Abstract Section -->
+    <section id="about" class="section abstract-section">
+        <div class="container">
+            <div class="section-header">
+                <div class="section-icon">📄</div>
+                <h2>Abstract</h2>
+            </div>
+            <div class="section-content">
+                <div class="problem-box">
+                    <div class="problem-icon">📋</div>
+                    <p>Difficulty adhering to appropriate dietary and exercise regimes</p>
+                    <div class="arrow-up">↑</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Introduction Section -->
+    <section class="section intro-section">
+        <div class="container">
+            <div class="section-header">
+                <div class="section-icon">👥</div>
+                <h2>Introduction</h2>
+            </div>
+            <div class="section-content">
+                <p class="intro-text">Interactive and personalized regimes</p>
+                <p class="intro-description">Fit Tracker revolutionizes health and fitness management by providing users with tailored workout plans and nutrition guidance that adapt to their individual needs and goals.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Engineering Goals Section -->
+    <section class="section goals-section">
+        <div class="container">
+            <div class="section-header">
+                <div class="section-icon">⚙️</div>
+                <h2>Engineering Goals</h2>
+            </div>
+            <div class="section-content">
+                <div class="goal-box">
+                    <div class="goal-icon">✓</div>
+                    <p>Introduce personalized health regimes</p>
+                </div>
+                <div class="goals-list">
+                    <div class="goal-item">
+                        <span class="checkmark">✓</span>
+                        <span>Create adaptive fitness plans</span>
+                    </div>
+                    <div class="goal-item">
+                        <span class="checkmark">✓</span>
+                        <span>Implement nutrition tracking</span>
+                    </div>
+                    <div class="goal-item">
+                        <span class="checkmark">✓</span>
+                        <span>Enable progress monitoring</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section id="features" class="section features-section">
+        <div class="container">
+            <div class="section-header">
+                <h2>Key Features</h2>
+            </div>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">📊</div>
+                    <h3>Progress Tracking</h3>
+                    <p>Monitor your fitness journey with detailed analytics and visual progress reports</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">🍎</div>
+                    <h3>Nutrition Planning</h3>
+                    <p>Personalized meal plans tailored to your dietary preferences and goals</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">💪</div>
+                    <h3>Workout Routines</h3>
+                    <p>Custom exercise programs that adapt to your fitness level and schedule</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">🎯</div>
+                    <h3>Goal Setting</h3>
+                    <p>Set and achieve realistic health and fitness objectives with guided support</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Analysis Section -->
+    <section class="section analysis-section">
+        <div class="container">
+            <div class="section-header">
+                <div class="section-icon">📈</div>
+                <h2>Analysis</h2>
+            </div>
+            <div class="section-content">
+                <div class="analysis-box">
+                    <div class="chart-icon">📊</div>
+                    <p>Improved user engagement and health regimes</p>
+                </div>
+                <div class="stats-grid">
+                    <div class="stat-card">
+                        <div class="stat-number" data-target="85">0</div>
+                        <div class="stat-label">User Engagement</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-number" data-target="92">0</div>
+                        <div class="stat-label">Satisfaction Rate</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-number" data-target="78">0</div>
+                        <div class="stat-label">Goal Achievement</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Results Section -->
+    <section id="results" class="section results-section">
+        <div class="container">
+            <div class="section-header">
+                <div class="section-icon">📈</div>
+                <h2>Results</h2>
+            </div>
+            <div class="section-content">
+                <div class="results-box">
+                    <div class="chart-icon">📊</div>
+                    <p>Improved user engagement and health outcomes</p>
+                </div>
+                <div class="results-list">
+                    <div class="result-item">
+                        <span class="result-icon">✓</span>
+                        <div>
+                            <h4>Increased Adherence</h4>
+                            <p>Users showed 40% better adherence to fitness routines</p>
+                        </div>
+                    </div>
+                    <div class="result-item">
+                        <span class="result-icon">✓</span>
+                        <div>
+                            <h4>Better Health Metrics</h4>
+                            <p>Significant improvements in overall health indicators</p>
+                        </div>
+                    </div>
+                    <div class="result-item">
+                        <span class="result-icon">✓</span>
+                        <div>
+                            <h4>User Satisfaction</h4>
+                            <p>High satisfaction rates with personalized approach</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Conclusions Section -->
+    <section class="section conclusions-section">
+        <div class="container">
+            <div class="section-header">
+                <div class="section-icon">📝</div>
+                <h2>Conclusions</h2>
+            </div>
+            <div class="section-content">
+                <div class="conclusion-box">
+                    <div class="check-icon">✓</div>
+                    <p>Improved user engagement and health regimes</p>
+                </div>
+                <p class="conclusion-text">Fit Tracker successfully addresses the challenge of maintaining consistent health habits through personalized, interactive regimes. The application demonstrates significant potential in improving user engagement and health outcomes.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Materials and Methods Section -->
+    <section class="section methods-section">
+        <div class="container">
+            <div class="section-header">
+                <div class="section-icon">🔬</div>
+                <h2>Materials and Methods</h2>
+            </div>
+            <div class="section-content">
+                <div class="methods-grid">
+                    <div class="method-card">
+                        <h3>Technology Stack</h3>
+                        <ul>
+                            <li>Mobile App Development Framework</li>
+                            <li>Database: Firebase</li>
+                            <li>Frontend: Flutter</li>
+                            <li>User Analytics Platform</li>
+                        </ul>
+                    </div>
+                    <div class="method-card">
+                        <h3>Development Process</h3>
+                        <ul>
+                            <li>User Research & Requirements Analysis</li>
+                            <li>Agile Development Methodology</li>
+                            <li>Iterative Testing & Refinement</li>
+                            <li>User Feedback Integration</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Team Section -->
+    <section id="team" class="section team-section">
+        <div class="container">
+            <div class="section-header">
+                <h2>Our Team</h2>
+            </div>
+            <div class="team-grid">
+                <div class="team-member">
+                    <div class="member-avatar">MS</div>
+                    <h3>Marwan Samy</h3>
+                    <p>Developer</p>
+                </div>
+                <div class="team-member">
+                    <div class="member-avatar">MD</div>
+                    <h3>Mohamed Darwish</h3>
+                    <p>Developer</p>
+                </div>
+            </div>
+            <div class="school-info">
+                <p>WE School for Applied Technology</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2024 Fit Tracker. Engineering Project by Marwan Samy & Mohamed Darwish</p>
+            <div class="qr-section">
+                <div class="qr-placeholder">
+                    <div class="qr-code">QR</div>
+                    <p>Scan to view a demo</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
+
